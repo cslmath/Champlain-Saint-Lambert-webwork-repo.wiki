@@ -1,6 +1,3 @@
-
-# Using Geogebra apps within WebWork problems:
-
 From the announcement at <http://webwork.maa.org/moodle/mod/forum/discuss.php?d=4536>:
 
 > WeBWorK problem authors,
