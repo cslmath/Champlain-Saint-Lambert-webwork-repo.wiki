@@ -1,4 +1,4 @@
-# Quick Summary:
+## Quick Summary:
 
 - the default grader is the "average grader": the student's grade is the average of all correctly filled answer blank (note that the MathObjects "Matrix" class counts as _one_ blank, if that is used).
 
